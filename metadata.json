@@ -1,0 +1,6 @@
+{
+  "name": "ブルーイ＆ビンゴ アドベンチャーゲーム",
+  "description": "ブルーイとビンゴと一緒にキーピーアップ、魔法の木琴、かげの国、おしゃべりストーリーを楽しめる子ども向けアドベンチャーアプリです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
